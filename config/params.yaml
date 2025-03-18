@@ -1,7 +1,7 @@
 urban_road_filter:
   ros__parameters:
-    fixed_frame: "left_os1/os1_lidar"
-    topic_name: "/left_os1/os1_cloud_node/points"
+    fixed_frame: "lexus3/os_left_a_laser_data_frame"
+    topic_name: "/lexus3/os_left/points"
     x_zero_method: true
     z_zero_method: true 
     star_shaped_method: true

@@ -32,3 +32,6 @@
 *.app
 
 .vscode
+
+# build
+build

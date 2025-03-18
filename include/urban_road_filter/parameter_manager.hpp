@@ -4,6 +4,7 @@
 #include "rclcpp/rclcpp.hpp"
 #include <string>
 #include <unordered_map>
+#include "rcl_interfaces/msg/set_parameters_result.hpp"
 
 class ParameterManager {
 public:
@@ -11,6 +12,8 @@ public:
 
     template<typename T>
     T getParameter(const std::string &name, const T &default_value) const;
+    // void parametersCallback(const rcl_interfaces::msg::ParameterEvent::SharedPtr event);
+    rcl_interfaces::msg::SetParametersResult parametersCallback(const std::vector<rclcpp::Parameter> &parameters);
 
 private:
     void declareParameters();

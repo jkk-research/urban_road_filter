@@ -27,8 +27,9 @@ Use the following commands to download and compile the package.
 
 ```
 cd ~/ros2_ws/src
-git clone https://github.com/jkk-research/urban_road_filter
-colcon build --packages-select  urban_road_filter
+git clone https://github.com/jkk-research/urban_road_filter -b ros2_dev
+cd ~/ros2_ws
+colcon build --packages-select  urban_road_filter --symlink-install
 ```
 
 # Getting started
@@ -63,7 +64,7 @@ ros2 bag play ~/Downloads/leaf-2021-04-23-campus.bag
 In a **new terminal** start the `urban_road_filter` node and `rviz2`:
 
 ```sh
-ros2 launch urban_road_filter demo.launch.py
+ros2 launch urban_road_filter urban_road_filter.launch.py
 ```
 
 # Cite & paper

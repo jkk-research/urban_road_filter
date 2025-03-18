@@ -3,7 +3,7 @@
 // Global variables.
 const int channels = 64;         // The number of channels of the LIDAR.
 std::string params::fixedFrame;  // Fixed Frame.
-std::string params::topicName;   // Subscribed topic.
+std::string params::topicName =  "/lexus3/os_left/points";  // Subscribed topic.
 bool params::x_zero_method, params::z_zero_method,
     params::star_shaped_method;  // Methods of roadside detection.
 float params::interval;          // Acceptable interval for the LIDAR's vertical angular resolution.
@@ -14,6 +14,7 @@ bool params::polysimp_allow = true;  // Enable polygon simplification.
 bool params::zavg_allow = true;      // Enable usage of average 'z' value as polygon height.
 float params::polysimp = 0.5;        // Coefficient of polygon simplification (ramer-douglas-peucker).
 float params::polyz = -1.5;          // Manually set z-coordinate (output polygon).
+
 
 int ghostcount = 0;  // Counter variable helping to remove obsolete markers (ghosts).
 
@@ -45,9 +46,15 @@ inline std_msgs::msg::ColorRGBA setcolor(float r, float g, float b, float a)
 
 Detector::Detector(const rclcpp::Node::SharedPtr& node)
 {
+  // Set QoS settings TODO: fix this or make it parameterizable
+  rclcpp::QoS qos_settings1 = rclcpp::QoS(rclcpp::KeepLast(5)).best_effort();
+  // Reliability: BEST_EFFORT
+  // History (Depth): KEEP_LAST (5)
+  // Durability: VOLATILE
+  
   // Subscribing to the given topic
   sub = node->create_subscription<sensor_msgs::msg::PointCloud2>(
-      params::topicName, 1, std::bind(&Detector::filtered, this, std::placeholders::_1));
+      params::topicName, qos_settings1, std::bind(&Detector::filtered, this, std::placeholders::_1));
 
   // Publishing filtered points
   pub_road = node->create_publisher<sensor_msgs::msg::PointCloud2>("road", 1);
@@ -55,6 +62,8 @@ Detector::Detector(const rclcpp::Node::SharedPtr& node)
   pub_box = node->create_publisher<sensor_msgs::msg::PointCloud2>("roi", 1);  // ROI - region of interest
   pub_pobroad = node->create_publisher<sensor_msgs::msg::PointCloud2>("road_probably", 1);
   pub_marker = node->create_publisher<visualization_msgs::msg::MarkerArray>("road_marker", 1);
+
+  // callback_handle_ = this->add_on_set_parameters_callback(std::bind(&ParameterManager::parametersCallback, this, std::placeholders::_1));
 
   // Detector::beam_init();
 
@@ -92,6 +101,7 @@ void Detector::quickSort(std::vector<std::vector<Point3D>>& array3D, int arc, in
 
 void Detector::filtered(const sensor_msgs::msg::PointCloud2::SharedPtr msg)
 {
+  // RCLCPP_INFO_ONCE(this->get_logger(), "Received point cloud message");
   pcl::PointCloud<pcl::PointXYZI> cloud;
   pcl::fromROSMsg(*msg, cloud);
   int i, j;

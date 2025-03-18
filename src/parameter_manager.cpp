@@ -2,6 +2,7 @@
 #include "rcl_interfaces/msg/parameter_descriptor.hpp"
 #include "rcl_interfaces/msg/floating_point_range.hpp"
 #include "rcl_interfaces/msg/integer_range.hpp"
+#include "rcl_interfaces/msg/set_parameters_result.hpp"
 
 ParameterManager::ParameterManager(rclcpp::Node::SharedPtr node) : node_(node) {
     declareParameters();
@@ -10,6 +11,21 @@ ParameterManager::ParameterManager(rclcpp::Node::SharedPtr node) : node_(node) {
         parameters_[param] = node_->get_parameter(param);
     }
 }
+
+// add parametersCallback
+
+rcl_interfaces::msg::SetParametersResult ParameterManager::parametersCallback(const std::vector<rclcpp::Parameter> &parameters) {
+    rcl_interfaces::msg::SetParametersResult result;
+    result.successful = true;
+    for (const auto &param : parameters) {
+        parameters_[param.get_name()] = param;
+        RCLCPP_INFO(node_->get_logger(), "Parameter '%s' set to '%s'", param.get_name().c_str(), param.value_to_string().c_str());
+    }
+    return result;
+}
+
+
+
 
 void ParameterManager::declareParameters() {
     // Declare common parameters

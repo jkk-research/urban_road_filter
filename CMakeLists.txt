@@ -26,7 +26,6 @@ find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(sensor_msgs REQUIRED)
 find_package(visualization_msgs REQUIRED)
-find_package(vision_msgs)
 find_package(geometry_msgs REQUIRED)
 find_package(tf2_ros REQUIRED)
 find_package(tf2 REQUIRED)
@@ -51,7 +50,8 @@ target_include_directories(parameter_manager PUBLIC
   ${rmw_INCLUDE_DIRS}
 )
 
-ament_target_dependencies(parameter_manager rclcpp tf2_ros tf2 tf2_eigen sensor_msgs visualization_msgs vision_msgs geometry_msgs pcl_ros rcl_interfaces)
+ament_target_dependencies(parameter_manager rclcpp tf2_ros tf2 tf2_eigen sensor_msgs visualization_msgs geometry_msgs pcl_ros rcl_interfaces) # TODO: ${ament_dependencies})
+
 
 add_executable(urban_road_filter_node
   src/main.cpp
@@ -71,7 +71,7 @@ target_include_directories(urban_road_filter_node PUBLIC
   ${rmw_INCLUDE_DIRS}
 )
 
-ament_target_dependencies(urban_road_filter_node rclcpp tf2_ros tf2 tf2_eigen sensor_msgs visualization_msgs vision_msgs geometry_msgs pcl_ros rcl_interfaces)
+ament_target_dependencies(urban_road_filter_node rclcpp tf2_ros tf2 tf2_eigen sensor_msgs visualization_msgs geometry_msgs pcl_ros rcl_interfaces)
 
 install(TARGETS
   urban_road_filter_node
