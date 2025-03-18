@@ -67,6 +67,10 @@ In a **new terminal** start the `urban_road_filter` node and `rviz2`:
 ros2 launch urban_road_filter urban_road_filter.launch.py
 ```
 
+```sh
+ros2 run urban_road_filter urban_road_filter_node --ros-args -p topic_name:=lexus3/os_left/points
+```
+
 # Cite & paper
 
 If you use any of this code please consider citing the [paper](https://www.mdpi.com/1424-8220/22/1/194):

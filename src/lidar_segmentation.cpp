@@ -101,7 +101,7 @@ void Detector::quickSort(std::vector<std::vector<Point3D>>& array3D, int arc, in
 
 void Detector::filtered(const sensor_msgs::msg::PointCloud2::SharedPtr msg)
 {
-  // RCLCPP_INFO_ONCE(this->get_logger(), "Received point cloud message");
+  // RCLCPP_INFO_STREAM_ONCE(node->get_logger(), "Received point cloud message frame id: ");// msg->header.frame_id.c_str());
   pcl::PointCloud<pcl::PointXYZI> cloud;
   pcl::fromROSMsg(*msg, cloud);
   int i, j;
