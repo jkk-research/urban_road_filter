@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-049f07012283ab600b9a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "urban_road_filter",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "parameter_manager::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-parameter_manager-Debug-811da94e729474291b58.json",
+					"name" : "parameter_manager",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Debug-9a6b790e43f9befc2062.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "urban_road_filter_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-urban_road_filter_node-Debug-b365d571da6ba405c8a9.json",
+					"name" : "urban_road_filter_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "urban_road_filter_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-urban_road_filter_uninstall-Debug-4d644ad258655f54685e.json",
+					"name" : "urban_road_filter_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/farraj/ros2_ws/src/urban_road_filter/build",
+		"source" : "/home/farraj/ros2_ws/src/urban_road_filter"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

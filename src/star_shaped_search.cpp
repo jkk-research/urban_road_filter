@@ -29,7 +29,7 @@ float slope(float x0, float y0, float x1, float y1) //get slope between 2 points
     return (y1 - y0) / (x1 - x0);
 }
 
-void Detector::beam_init()    //beam initialization
+void Detector::beam_init()    
 {
     {
         float fi, off = 0.5 * width;    //temporary variables

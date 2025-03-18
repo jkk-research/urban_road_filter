@@ -1,0 +1,1511 @@
+Detecting CXX compiler ABI info failed to compile with the following output:
+Change Dir: /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/ninja cmTC_723e3 && [1/2] Building CXX object CMakeFiles/cmTC_723e3.dir/CMakeCXXCompilerABI.cpp.o
+FAILED: CMakeFiles/cmTC_723e3.dir/CMakeCXXCompilerABI.cpp.o 
+/usr/bin/clang++   -v -MD -MT CMakeFiles/cmTC_723e3.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_723e3.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_723e3.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp
+sh: 0: getcwd() failed: No such file or directory
+Ubuntu clang version 14.0.0-1ubuntu1.1
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/11
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Selected GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Candidate multilib: .;@m64
+Selected multilib: .;@m64
+Found CUDA installation: /usr/local/cuda, version 
+ (in-process)
+ "/usr/lib/llvm-14/bin/clang" -cc1 -triple x86_64-pc-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu x86-64 -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -resource-dir /usr/lib/llvm-14/lib/clang/14.0.0 -dependency-file CMakeFiles/cmTC_723e3.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_723e3.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/c++/12 -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/x86_64-linux-gnu/c++/12 -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/c++/12/backward -internal-isystem /usr/lib/llvm-14/lib/clang/14.0.0/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include -internal-externc-isystem /usr/include/x86_64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdeprecated-macro -ferror-limit 19 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_723e3.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp
+clang -cc1 version 14.0.0 based upon LLVM 14.0.0 default target x86_64-pc-linux-gnu
+ignoring nonexistent directory "/usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include"
+ignoring nonexistent directory "/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/c++/12
+ /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/x86_64-linux-gnu/c++/12
+ /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/c++/12/backward
+ /usr/lib/llvm-14/lib/clang/14.0.0/include
+ /usr/local/include
+ /usr/include/x86_64-linux-gnu
+ /usr/include
+End of search list.
+error: unable to open output file 'CMakeFiles/cmTC_723e3.dir/CMakeCXXCompilerABI.cpp.o': 'No such file or directory'
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+error: error reading 'CMakeCXXCompilerId.cpp'
+1 error generated.
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: --c++ 
+
+The output was:
+1
+clang: error: unsupported option '--c++'
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: --c++ 
+
+The output was:
+1
+clang: error: unsupported option '--c++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: --ec++ 
+
+The output was:
+1
+clang: error: unsupported option '--ec++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: --ec++ 
+
+The output was:
+1
+clang: error: unsupported option '--ec++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCXXCompilerId.cpp'
+1 error generated.
+
+
+Detecting C compiler ABI info failed to compile with the following output:
+Change Dir: /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/ninja cmTC_7778f && [1/2] Building C object CMakeFiles/cmTC_7778f.dir/CMakeCCompilerABI.c.o
+Ubuntu clang version 14.0.0-1ubuntu1.1
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/11
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Selected GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Candidate multilib: .;@m64
+Selected multilib: .;@m64
+Found CUDA installation: /usr/local/cuda, version 
+ (in-process)
+ "/usr/lib/llvm-14/bin/clang" -cc1 -triple x86_64-pc-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu x86-64 -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp -resource-dir /usr/lib/llvm-14/lib/clang/14.0.0 -dependency-file CMakeFiles/cmTC_7778f.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_7778f.dir/CMakeCCompilerABI.c.o -sys-header-deps -internal-isystem /usr/lib/llvm-14/lib/clang/14.0.0/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include -internal-externc-isystem /usr/include/x86_64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdebug-compilation-dir=/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp -ferror-limit 19 -fgnuc-version=4.2.1 -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_7778f.dir/CMakeCCompilerABI.c.o -x c /usr/share/cmake-3.22/Modules/CMakeCCompilerABI.c
+clang -cc1 version 14.0.0 based upon LLVM 14.0.0 default target x86_64-pc-linux-gnu
+ignoring nonexistent directory "/usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include"
+ignoring nonexistent directory "/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /usr/lib/llvm-14/lib/clang/14.0.0/include
+ /usr/local/include
+ /usr/include/x86_64-linux-gnu
+ /usr/include
+End of search list.
+[2/2] Linking C executable cmTC_7778f
+FAILED: cmTC_7778f 
+: && /usr/bin/clang-14  -v CMakeFiles/cmTC_7778f.dir/CMakeCCompilerABI.c.o -o cmTC_7778f   && :
+Ubuntu clang version 14.0.0-1ubuntu1.1
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/11
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Selected GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Candidate multilib: .;@m64
+Selected multilib: .;@m64
+Found CUDA installation: /usr/local/cuda, version 
+clang: error: no such file or directory: 'CMakeFiles/cmTC_7778f.dir/CMakeCCompilerABI.c.o'
+ninja: build stopped: subcommand failed.
+
+
+
+
+Detecting CXX compiler ABI info failed to compile with the following output:
+Change Dir: /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/ninja cmTC_a3c4b && [1/2] Building CXX object CMakeFiles/cmTC_a3c4b.dir/CMakeCXXCompilerABI.cpp.o
+FAILED: CMakeFiles/cmTC_a3c4b.dir/CMakeCXXCompilerABI.cpp.o 
+/usr/bin/clang++-14   -v -MD -MT CMakeFiles/cmTC_a3c4b.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_a3c4b.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_a3c4b.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp
+Ubuntu clang version 14.0.0-1ubuntu1.1
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/11
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Selected GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Candidate multilib: .;@m64
+Selected multilib: .;@m64
+Found CUDA installation: /usr/local/cuda, version 
+ (in-process)
+ "/usr/lib/llvm-14/bin/clang" -cc1 -triple x86_64-pc-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu x86-64 -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp -resource-dir /usr/lib/llvm-14/lib/clang/14.0.0 -dependency-file CMakeFiles/cmTC_a3c4b.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_a3c4b.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/c++/12 -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/x86_64-linux-gnu/c++/12 -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/c++/12/backward -internal-isystem /usr/lib/llvm-14/lib/clang/14.0.0/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include -internal-externc-isystem /usr/include/x86_64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdeprecated-macro -fdebug-compilation-dir=/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp -ferror-limit 19 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_a3c4b.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp
+clang -cc1 version 14.0.0 based upon LLVM 14.0.0 default target x86_64-pc-linux-gnu
+ignoring nonexistent directory "/usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include"
+ignoring nonexistent directory "/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/c++/12
+ /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/x86_64-linux-gnu/c++/12
+ /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/c++/12/backward
+ /usr/lib/llvm-14/lib/clang/14.0.0/include
+ /usr/local/include
+ /usr/include/x86_64-linux-gnu
+ /usr/include
+End of search list.
+error: unable to open output file 'CMakeFiles/cmTC_a3c4b.dir/CMakeCXXCompilerABI.cpp.o': 'No such file or directory'
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+
+
+Determining if the C compiler works failed with the following output:
+Change Dir: /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/ninja cmTC_59d87 && [1/2] Building C object CMakeFiles/cmTC_59d87.dir/testCCompiler.c.o
+FAILED: CMakeFiles/cmTC_59d87.dir/testCCompiler.c.o 
+/usr/bin/clang    -MD -MT CMakeFiles/cmTC_59d87.dir/testCCompiler.c.o -MF CMakeFiles/cmTC_59d87.dir/testCCompiler.c.o.d -o CMakeFiles/cmTC_59d87.dir/testCCompiler.c.o -c /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp/testCCompiler.c
+clang: error: no such file or directory: '/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp/testCCompiler.c'
+clang: error: no input files
+ninja: build stopped: subcommand failed.
+
+
+
+Determining if the CXX compiler works failed with the following output:
+Change Dir: /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/ninja cmTC_d9648 && [1/2] Building CXX object CMakeFiles/cmTC_d9648.dir/testCXXCompiler.cxx.o
+FAILED: CMakeFiles/cmTC_d9648.dir/testCXXCompiler.cxx.o 
+/usr/bin/clang++-14    -MD -MT CMakeFiles/cmTC_d9648.dir/testCXXCompiler.cxx.o -MF CMakeFiles/cmTC_d9648.dir/testCXXCompiler.cxx.o.d -o CMakeFiles/cmTC_d9648.dir/testCXXCompiler.cxx.o -c /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp/testCXXCompiler.cxx
+clang: error: no such file or directory: '/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp/testCXXCompiler.cxx'
+clang: error: no input files
+ninja: build stopped: subcommand failed.
+
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: -Aa 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: -Aa 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: -D__CLASSIC_C__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: -D__CLASSIC_C__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCCompilerId.c'
+1 error generated.
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCCompilerId.c'
+1 error generated.
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: -c;-I__does_not_exist__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: -c;-I__does_not_exist__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: -Aa 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: -Aa 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: -D__CLASSIC_C__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: -D__CLASSIC_C__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCCompilerId.c'
+1 error generated.
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCCompilerId.c'
+1 error generated.
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: -c;-I__does_not_exist__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Checking whether the C compiler is IAR using "" did not match "IAR .+ Compiler":
+clang: error: no input files
+Checking whether the C compiler is IAR using "" did not match "IAR .+ Compiler":
+clang: error: no input files
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+error: error reading 'CMakeCXXCompilerId.cpp'
+1 error generated.
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: --c++ 
+
+The output was:
+1
+clang: error: unsupported option '--c++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: --c++ 
+
+The output was:
+1
+clang: error: unsupported option '--c++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: --ec++ 
+
+The output was:
+1
+clang: error: unsupported option '--ec++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: --ec++ 
+
+The output was:
+1
+clang: error: unsupported option '--ec++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCXXCompilerId.cpp'
+1 error generated.
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCXXCompilerId.cpp'
+1 error generated.
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: -c;-I__does_not_exist__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: -c;-I__does_not_exist__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: --c++ 
+
+The output was:
+1
+clang: error: unsupported option '--c++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: --c++ 
+
+The output was:
+1
+clang: error: unsupported option '--c++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: --ec++ 
+
+The output was:
+1
+clang: error: unsupported option '--ec++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: --ec++ 
+
+The output was:
+1
+clang: error: unsupported option '--ec++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCXXCompilerId.cpp'
+1 error generated.
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCXXCompilerId.cpp'
+1 error generated.
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: -c;-I__does_not_exist__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Checking whether the CXX compiler is IAR using "" did not match "IAR .+ Compiler":
+clang: error: no input files
+Checking whether the CXX compiler is IAR using "" did not match "IAR .+ Compiler":
+clang: error: no input files
+Detecting C compiler ABI info failed to compile with the following output:
+Change Dir: /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/ninja cmTC_0f56a && [1/2] Building C object CMakeFiles/cmTC_0f56a.dir/CMakeCCompilerABI.c.o
+Ubuntu clang version 14.0.0-1ubuntu1.1
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/11
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Selected GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Candidate multilib: .;@m64
+Selected multilib: .;@m64
+Found CUDA installation: /usr/local/cuda, version 
+ (in-process)
+ "/usr/lib/llvm-14/bin/clang" -cc1 -triple x86_64-pc-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu x86-64 -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp -resource-dir /usr/lib/llvm-14/lib/clang/14.0.0 -internal-isystem /usr/lib/llvm-14/lib/clang/14.0.0/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include -internal-externc-isystem /usr/include/x86_64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdebug-compilation-dir=/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp -ferror-limit 19 -fgnuc-version=4.2.1 -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_0f56a.dir/CMakeCCompilerABI.c.o -x c /usr/share/cmake-3.22/Modules/CMakeCCompilerABI.c
+clang -cc1 version 14.0.0 based upon LLVM 14.0.0 default target x86_64-pc-linux-gnu
+ignoring nonexistent directory "/usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include"
+ignoring nonexistent directory "/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /usr/lib/llvm-14/lib/clang/14.0.0/include
+ /usr/local/include
+ /usr/include/x86_64-linux-gnu
+ /usr/include
+End of search list.
+[2/2] Linking C executable cmTC_0f56a
+FAILED: cmTC_0f56a 
+: && /usr/bin/clang  -v CMakeFiles/cmTC_0f56a.dir/CMakeCCompilerABI.c.o -o cmTC_0f56a   && :
+Ubuntu clang version 14.0.0-1ubuntu1.1
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/11
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Selected GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Candidate multilib: .;@m64
+Selected multilib: .;@m64
+Found CUDA installation: /usr/local/cuda, version 
+clang: error: no such file or directory: 'CMakeFiles/cmTC_0f56a.dir/CMakeCCompilerABI.c.o'
+ninja: build stopped: subcommand failed.
+
+
+
+
+Detecting CXX compiler ABI info failed to compile with the following output:
+Change Dir: /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/ninja cmTC_079e0 && [1/2] Building CXX object CMakeFiles/cmTC_079e0.dir/CMakeCXXCompilerABI.cpp.o
+FAILED: CMakeFiles/cmTC_079e0.dir/CMakeCXXCompilerABI.cpp.o 
+/usr/bin/clang++-14   -v -o CMakeFiles/cmTC_079e0.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp
+Ubuntu clang version 14.0.0-1ubuntu1.1
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/11
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Selected GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Candidate multilib: .;@m64
+Selected multilib: .;@m64
+Found CUDA installation: /usr/local/cuda, version 
+ (in-process)
+ "/usr/lib/llvm-14/bin/clang" -cc1 -triple x86_64-pc-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu x86-64 -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp -resource-dir /usr/lib/llvm-14/lib/clang/14.0.0 -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/c++/12 -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/x86_64-linux-gnu/c++/12 -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/c++/12/backward -internal-isystem /usr/lib/llvm-14/lib/clang/14.0.0/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include -internal-externc-isystem /usr/include/x86_64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdeprecated-macro -fdebug-compilation-dir=/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp -ferror-limit 19 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_079e0.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp
+clang -cc1 version 14.0.0 based upon LLVM 14.0.0 default target x86_64-pc-linux-gnu
+ignoring nonexistent directory "/usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include"
+ignoring nonexistent directory "/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/c++/12
+ /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/x86_64-linux-gnu/c++/12
+ /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/c++/12/backward
+ /usr/lib/llvm-14/lib/clang/14.0.0/include
+ /usr/local/include
+ /usr/include/x86_64-linux-gnu
+ /usr/include
+End of search list.
+error: unable to open output file 'CMakeFiles/cmTC_079e0.dir/CMakeCXXCompilerABI.cpp.o': 'No such file or directory'
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+
+
+Determining if the C compiler works failed with the following output:
+Change Dir: /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/ninja cmTC_14ba6 && [1/2] Building C object CMakeFiles/cmTC_14ba6.dir/testCCompiler.c.o
+FAILED: CMakeFiles/cmTC_14ba6.dir/testCCompiler.c.o 
+/usr/bin/clang    -o CMakeFiles/cmTC_14ba6.dir/testCCompiler.c.o -c /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp/testCCompiler.c
+clang: error: no such file or directory: '/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp/testCCompiler.c'
+clang: error: no input files
+ninja: build stopped: subcommand failed.
+
+
+
+Determining if the CXX compiler works failed with the following output:
+Change Dir: /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/ninja cmTC_ae497 && [1/2] Building CXX object CMakeFiles/cmTC_ae497.dir/testCXXCompiler.cxx.o
+FAILED: CMakeFiles/cmTC_ae497.dir/testCXXCompiler.cxx.o 
+/usr/bin/clang++-14    -o CMakeFiles/cmTC_ae497.dir/testCXXCompiler.cxx.o -c /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp/testCXXCompiler.cxx
+clang: error: no such file or directory: '/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp/testCXXCompiler.cxx'
+clang: error: no input files
+ninja: build stopped: subcommand failed.
+
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: -Aa 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: -Aa 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: -D__CLASSIC_C__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: -D__CLASSIC_C__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCCompilerId.c'
+1 error generated.
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCCompilerId.c'
+1 error generated.
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: -c;-I__does_not_exist__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: -c;-I__does_not_exist__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: -Aa 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: -Aa 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: -D__CLASSIC_C__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: -D__CLASSIC_C__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCCompilerId.c'
+1 error generated.
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang-14 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCCompilerId.c'
+1 error generated.
+
+
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /usr/bin/clang 
+Build flags: 
+Id flags: -c;-I__does_not_exist__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCCompilerId.c'
+clang: error: no input files
+
+
+Checking whether the C compiler is IAR using "" did not match "IAR .+ Compiler":
+clang: error: no input files
+Checking whether the C compiler is IAR using "" did not match "IAR .+ Compiler":
+clang: error: no input files
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+error: error reading 'CMakeCXXCompilerId.cpp'
+1 error generated.
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: --c++ 
+
+The output was:
+1
+clang: error: unsupported option '--c++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: --c++ 
+
+The output was:
+1
+clang: error: unsupported option '--c++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: --ec++ 
+
+The output was:
+1
+clang: error: unsupported option '--ec++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: --ec++ 
+
+The output was:
+1
+clang: error: unsupported option '--ec++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCXXCompilerId.cpp'
+1 error generated.
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCXXCompilerId.cpp'
+1 error generated.
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: -c;-I__does_not_exist__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: -c;-I__does_not_exist__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: -c 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: --c++ 
+
+The output was:
+1
+clang: error: unsupported option '--c++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: --c++ 
+
+The output was:
+1
+clang: error: unsupported option '--c++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: --ec++ 
+
+The output was:
+1
+clang: error: unsupported option '--ec++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: --ec++ 
+
+The output was:
+1
+clang: error: unsupported option '--ec++'
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCXXCompilerId.cpp'
+1 error generated.
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++ 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+error: error reading 'CMakeCXXCompilerId.cpp'
+1 error generated.
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/clang++-14 
+Build flags: 
+Id flags: -c;-I__does_not_exist__ 
+
+The output was:
+1
+clang: error: no such file or directory: 'CMakeCXXCompilerId.cpp'
+clang: error: no input files
+
+
+Checking whether the CXX compiler is IAR using "" did not match "IAR .+ Compiler":
+clang: error: no input files
+Checking whether the CXX compiler is IAR using "" did not match "IAR .+ Compiler":
+clang: error: no input files
+Detecting C compiler ABI info failed to compile with the following output:
+Change Dir: /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/ninja cmTC_22e61 && [1/2] Building C object CMakeFiles/cmTC_22e61.dir/CMakeCCompilerABI.c.o
+Ubuntu clang version 14.0.0-1ubuntu1.1
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/11
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Selected GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Candidate multilib: .;@m64
+Selected multilib: .;@m64
+Found CUDA installation: /usr/local/cuda, version 
+ (in-process)
+ "/usr/lib/llvm-14/bin/clang" -cc1 -triple x86_64-pc-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu x86-64 -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp -resource-dir /usr/lib/llvm-14/lib/clang/14.0.0 -internal-isystem /usr/lib/llvm-14/lib/clang/14.0.0/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include -internal-externc-isystem /usr/include/x86_64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdebug-compilation-dir=/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp -ferror-limit 19 -fgnuc-version=4.2.1 -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_22e61.dir/CMakeCCompilerABI.c.o -x c /usr/share/cmake-3.22/Modules/CMakeCCompilerABI.c
+clang -cc1 version 14.0.0 based upon LLVM 14.0.0 default target x86_64-pc-linux-gnu
+ignoring nonexistent directory "/usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include"
+ignoring nonexistent directory "/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /usr/lib/llvm-14/lib/clang/14.0.0/include
+ /usr/local/include
+ /usr/include/x86_64-linux-gnu
+ /usr/include
+End of search list.
+[2/2] Linking C executable cmTC_22e61
+FAILED: cmTC_22e61 
+: && /usr/bin/clang  -v CMakeFiles/cmTC_22e61.dir/CMakeCCompilerABI.c.o -o cmTC_22e61   && :
+Ubuntu clang version 14.0.0-1ubuntu1.1
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/11
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Selected GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Candidate multilib: .;@m64
+Selected multilib: .;@m64
+Found CUDA installation: /usr/local/cuda, version 
+clang: error: no such file or directory: 'CMakeFiles/cmTC_22e61.dir/CMakeCCompilerABI.c.o'
+ninja: build stopped: subcommand failed.
+
+
+
+
+Detecting CXX compiler ABI info failed to compile with the following output:
+Change Dir: /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/ninja cmTC_119c3 && [1/2] Building CXX object CMakeFiles/cmTC_119c3.dir/CMakeCXXCompilerABI.cpp.o
+FAILED: CMakeFiles/cmTC_119c3.dir/CMakeCXXCompilerABI.cpp.o 
+/usr/bin/clang++-14   -v -o CMakeFiles/cmTC_119c3.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp
+Ubuntu clang version 14.0.0-1ubuntu1.1
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/11
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Selected GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/12
+Candidate multilib: .;@m64
+Selected multilib: .;@m64
+Found CUDA installation: /usr/local/cuda, version 
+ (in-process)
+ "/usr/lib/llvm-14/bin/clang" -cc1 -triple x86_64-pc-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu x86-64 -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp -resource-dir /usr/lib/llvm-14/lib/clang/14.0.0 -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/c++/12 -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/x86_64-linux-gnu/c++/12 -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/c++/12/backward -internal-isystem /usr/lib/llvm-14/lib/clang/14.0.0/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include -internal-externc-isystem /usr/include/x86_64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdeprecated-macro -fdebug-compilation-dir=/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp -ferror-limit 19 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_119c3.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp
+clang -cc1 version 14.0.0 based upon LLVM 14.0.0 default target x86_64-pc-linux-gnu
+ignoring nonexistent directory "/usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include"
+ignoring nonexistent directory "/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/c++/12
+ /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/x86_64-linux-gnu/c++/12
+ /usr/bin/../lib/gcc/x86_64-linux-gnu/12/../../../../include/c++/12/backward
+ /usr/lib/llvm-14/lib/clang/14.0.0/include
+ /usr/local/include
+ /usr/include/x86_64-linux-gnu
+ /usr/include
+End of search list.
+error: unable to open output file 'CMakeFiles/cmTC_119c3.dir/CMakeCXXCompilerABI.cpp.o': 'No such file or directory'
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+
+
+Determining if the C compiler works failed with the following output:
+Change Dir: /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/ninja cmTC_6d0ed && [1/2] Building C object CMakeFiles/cmTC_6d0ed.dir/testCCompiler.c.o
+FAILED: CMakeFiles/cmTC_6d0ed.dir/testCCompiler.c.o 
+/usr/bin/clang    -o CMakeFiles/cmTC_6d0ed.dir/testCCompiler.c.o -c /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp/testCCompiler.c
+clang: error: no such file or directory: '/home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp/testCCompiler.c'
+clang: error: no input files
+ninja: build stopped: subcommand failed.
+
+
+
+Determining if the CXX compiler works failed with the following output:
+Change Dir: /home/farraj/ros2_ws/src/urban_road_filter/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/ninja cmTC_fd2bf && ninja: error: loading 'build.ninja': No such file or directory
+
+
+

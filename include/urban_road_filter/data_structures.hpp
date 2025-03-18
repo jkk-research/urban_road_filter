@@ -1,140 +1,147 @@
-#ifndef URBAN_ROAD_FILTER_DATA_STRUCTURES_HPP_
-#define URBAN_ROAD_FILTER_DATA_STRUCTURES_HPP_
+#pragma once
 
-/*Basic includes.*/
-#include <stdio.h>
-#include <iostream>
-#include <algorithm>
-#include <math.h>
-#include <cmath>
+// Standard includes.
 #include <vector>
 #include <memory>
 #include <functional>
 #include <string>
 
-/*Includes for ROS 2.*/
-#include <rclcpp/rclcpp.hpp>
+// ROS 2 includes.
+#include "rclcpp/rclcpp.hpp"
 
-/*Includes for Markers.*/
+// Visualization markers.
 #include <visualization_msgs/msg/marker.hpp>
 #include <visualization_msgs/msg/marker_array.hpp>
 
-/*Includes for PCL.*/
+// PCL includes.
 #include <pcl_conversions/pcl_conversions.h>
 #include <pcl/point_cloud.h>
 #include <pcl/point_types.h>
 #include <pcl/filters/conditional_removal.h>
-#include <pcl/impl/point_types.hpp>
+#include <pcl/common/common.h>
+#include <pcl_ros/transforms.hpp>
 
-/*ramer-douglas-peucker*/
+// ramer-douglas-peucker includes using Boost.Geometry.
 #include <boost/geometry.hpp>
 #include <boost/geometry/geometries/linestring.hpp>
 #include <boost/geometry/geometries/point_xy.hpp>
 #include <boost/assign.hpp>
-
-// #include "parameter_handler/ParameterValue.hpp"
+#include <boost/shared_ptr.hpp>
 
 using namespace boost::assign;
 
-namespace boost { namespace geometry { namespace traits {
-    template <typename PointT>
-    struct tag<PointT> {
-        typedef boost::geometry::point_tag type;
-    };
-}}}
+typedef boost::geometry::model::d2::point_xy<float> xy;
 
-namespace boost { namespace geometry { namespace traits {
-    template <>
-    struct coordinate_type<pcl::PointXYZI> {
-        typedef float type;
-    };
-}}}
-
-namespace boost { namespace geometry { namespace traits {
-    template <>
-    struct coordinate_system<pcl::PointXYZI> {
-        typedef boost::geometry::cs::cartesian type;
-    };
-}}}
-
-namespace boost { namespace geometry { namespace traits {
-    template <>
-    struct dimension<pcl::PointXYZI> : boost::mpl::int_<2> {};
-}}}
-
-typedef boost::geometry::model::d2::point_xy<float> xy;  // Define xy here!
-
-struct Point2D{
+struct Point2D {
     pcl::PointXYZI p;
     float d;
     float alpha;
     short isCurbPoint;
 };
 
-struct Point3D:public Point2D{
+struct Point3D : public Point2D {
     float newY;
 };
 
-struct polar    //polar-coordinate struct for the points
-{
-    int id;     //original ID of point (from input cloud)
-    float r;    //radial coordinate
-    float fi;   //angular coordinate (ccw angle from x-axis)
+struct polar {
+    int id;     // Original ID of point (from input cloud)
+    float r;    // Radial coordinate
+    float fi;   // Angular coordinate (ccw angle from x-axis)
 };
 
-struct box      //struct for detection beams
-{
-    std::vector<polar> p; //points within the beam's area
-    //box *l, *r;           //pointer to adjacent beams (currently not used)
-    bool yx;              //whether it is aligned more with the y-axis (than the x-axis)
-    float o, d;           //internal parameters (trigonometry)
+struct box {
+    std::vector<polar> p; // Points within the beam's area
+    bool yx;              // Aligns more with y-axis than x-axis
+    float o, d;           // Internal parameters (trigonometry)
 };
 
 namespace params {
-    extern std::string fixedFrame;
-    extern std::string topicName;
-    extern bool x_zero_method, z_zero_method, star_shaped_method;
-    extern bool blind_spots;
-    extern int xDirection;
-    extern float interval;
-    extern float curbHeight;
-    extern int curbPoints;
-    extern float beamZone;
-    extern float angleFilter1;
-    extern float angleFilter2;
-    extern float angleFilter3;
-    extern float min_X, max_X, min_Y, max_Y, min_Z, max_Z;
-    extern float kdev_param;
-    extern float kdist_param;
-    extern bool starbeam_filter;
-    extern int dmin_param;
-    extern bool polysimp_allow;
-    extern bool zavg_allow;
-    extern float polysimp;
-    extern float polyz;
-    extern int curbPoints;
-    extern float curbHeight;
-}
+    extern std::string fixedFrame;       // Fixed Frame
+    extern std::string topicName;        // Subscribed topic
+    extern bool x_zero_method, z_zero_method, star_shaped_method; // Detection methods
+    extern bool blind_spots;             // Blind-spot correction flag
+    extern float interval;               // Vertical angular resolution interval
+    extern std::string cloud_topic;      // Cloud topic
+    extern std::string world_frame;      // World frame
+    extern double voxel_leaf_size;       // Voxel leaf size
+    extern double x_filter_min;          // X filter min
+    extern double x_filter_max;          // X filter max
+    extern double y_filter_min;          // Y filter min
+    extern double y_filter_max;          // Y filter max
+    extern double z_filter_min;          // Z filter min
+    extern double z_filter_max;          // Z filter max
+    extern int plane_max_iterations;     // Plane max iterations
+    extern double plane_distance_threshold; // Plane distance threshold
+    extern double cluster_tolerance;     // Cluster tolerance
+    extern int cluster_min_size;         // Cluster min size
+    extern int cluster_max_size;         // Cluster max size
 
-template <typename PointT>
-class FilteringCondition : public pcl::ConditionBase<PointT>
-{
-public:
-  using Ptr = std::shared_ptr<FilteringCondition<PointT>>;
-  using ConstPtr = std::shared_ptr<const FilteringCondition<PointT>>;
-  using FunctorT = std::function<bool(const PointT&)>;
-
-  FilteringCondition(FunctorT evaluator)
-    : pcl::ConditionBase<PointT>(), _evaluator(evaluator)
-  {}
-
-  virtual bool evaluate(const PointT &point) const override {
-    // just delegate ALL the work to the injected std::function
-    return _evaluator(point);
-  }
-
-private:
-  FunctorT _evaluator;
+    extern float beamZone;               // Width of the beam zone
+    extern float angleFilter1;           // Angle filter 1
+    extern float angleFilter2;           // Angle filter 2
+    extern float angleFilter3;           // Angle filter 3
+    extern float min_X, max_X, min_Y, max_Y, min_Z, max_Z; // Area dimensions
+    extern float kdev_param;             // Kdev parameter
+    extern float kdist_param;            // Kdist parameter
+    extern bool starbeam_filter;         // Starbeam filter toggle
+    extern int dmin_param;               // Dmin parameter
+    extern bool polysimp_allow;          // Polygon simplification allow
+    extern bool zavg_allow;              // Z average allow
+    extern float polysimp;               // Polygon simplification factor
+    extern float polyz;                  // Manual Z coordinate for polygon
+    extern float curbHeight;             // Curb height
+    extern int curbPoints;               // Curb points
+    extern float kdev_param;             // Kdev parameter
+    extern float kdist_param;            // Kdist parameter
+    extern int dmin_param;               // Dmin parameter
+    extern int xDirection;             // X direction
 };
 
-#endif 
+template <typename PointT>
+class FilteringCondition : public pcl::ConditionBase<PointT> {
+public:
+    using Ptr = std::shared_ptr<FilteringCondition<PointT>>;
+    using ConstPtr = std::shared_ptr<const FilteringCondition<PointT>>;
+    using FunctorT = std::function<bool(const PointT&)>;
+
+    explicit FilteringCondition(FunctorT evaluator)
+      : pcl::ConditionBase<PointT>(), evaluator_(std::move(evaluator))
+    {}
+
+    bool evaluate(const PointT &point) const override {
+        return evaluator_(point);
+    }
+
+private:
+    FunctorT evaluator_;
+};
+
+class Detector {
+public:
+    explicit Detector(const rclcpp::Node::SharedPtr & node);
+
+    int partition(std::vector<std::vector<Point3D>>& array3D, int arc, int low, int high);
+    void quickSort(std::vector<std::vector<Point3D>>& array3D, int arc, int low, int high);
+    void filtered(const sensor_msgs::msg::PointCloud2::SharedPtr msg);
+    void starShapedSearch(std::vector<Point2D>& array2D);
+    void beam_init();
+    void xZeroMethod(std::vector<std::vector<Point3D>>& array3D, int index, int* indexArray);
+    void zZeroMethod(std::vector<std::vector<Point3D>>& array3D, int index, int* indexArray);
+    void blindSpots(std::vector<std::vector<Point3D>>& array3D, int index, int* indexArray, float* maxDistance);
+
+private:
+    rclcpp::Publisher<sensor_msgs::msg::PointCloud2>::SharedPtr pub_road;
+    rclcpp::Publisher<sensor_msgs::msg::PointCloud2>::SharedPtr pub_high;
+    rclcpp::Publisher<sensor_msgs::msg::PointCloud2>::SharedPtr pub_box;
+    rclcpp::Publisher<sensor_msgs::msg::PointCloud2>::SharedPtr pub_pobroad;
+    rclcpp::Publisher<visualization_msgs::msg::MarkerArray>::SharedPtr pub_marker;
+
+    rclcpp::Subscription<sensor_msgs::msg::PointCloud2>::SharedPtr sub;
+
+    boost::geometry::model::linestring<xy> line;
+    boost::geometry::model::linestring<xy> simplified;
+
+    std::vector<box> beams = std::vector<box>(360); // Beams
+    std::vector<box *> beamp = std::vector<box *>(361); // Pointers to the beams (+1 -> 0 AND 360)
+    float Kfi; // Internal parameter for assigning points to their corresponding sectors
+};

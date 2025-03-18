@@ -1,0 +1,24 @@
+urban_road_filter:
+  ros__parameters:
+    fixed_frame: "left_os1/os1_lidar"
+    topic_name: "/left_os1/os1_cloud_node/points"
+    x_zero_method: true
+    z_zero_method: true 
+    star_shaped_method: true
+    blind_spots_method: true
+    interval: 0.18 
+    cloud_topic: "/points"
+    world_frame: "laser_data_frame"
+    camera_frame: "laser_data_frame"
+    voxel_leaf_size: 0.25
+    x_filter_min: 1.0
+    x_filter_max: 120.0
+    y_filter_min: -25.0
+    y_filter_max: 10.0
+    z_filter_min: -1.0
+    z_filter_max: 8.0
+    plane_max_iterations: 100
+    plane_distance_threshold: 0.4
+    cluster_tolerance: 1.5
+    cluster_min_size: 3
+    cluster_max_size: 1500

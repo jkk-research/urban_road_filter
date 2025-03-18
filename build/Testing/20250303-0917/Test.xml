@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20250303-0917-Experimental"
+	Name="Barham"
+	Generator="ctest-3.22.1"
+	CompilerName="/usr/bin/clang++-14"
+	CompilerVersion="14.0.0"
+	OSName="Linux"
+	Hostname="Barham"
+	OSRelease="5.15.167.4-microsoft-standard-WSL2"
+	OSVersion="#1 SMP Tue Nov 5 00:21:55 UTC 2024"
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="GenuineIntel"
+	VendorID="Intel Corporation"
+	FamilyID="6"
+	ModelID="154"
+	ProcessorCacheSize="24576"
+	NumberOfLogicalCPU="20"
+	NumberOfPhysicalCPU="10"
+	TotalVirtualMemory="2048"
+	TotalPhysicalMemory="7806"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="2688.01"
+	>
+	<Testing>
+		<StartDateTime>Mar 03 23:52 CET</StartDateTime>
+		<StartTestTime>1741042324</StartTestTime>
+		<TestList/>
+		<EndDateTime>Mar 03 23:52 CET</EndDateTime>
+		<EndTestTime>1741042324</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>
